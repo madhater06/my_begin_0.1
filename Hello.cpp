@@ -12,7 +12,7 @@ int main ()
     3_?? => major arcana
     * why I choose that? i don't know & I don't care
     */
-    cout <<"hello visitor, Do you want to make contract with me? (y[yes]\\n[no])\n";cin>>macont;
+    cout <<"\nhello visitor, Do you want to make contract with me? (y[yes]\\n[no])\n";cin>>macont;
     // 0 pathway (greed)
     if (macont =="y" || macont == "Y" || macont == "yes" || macont == "YES" || macont == "Yes")
     {
@@ -29,8 +29,8 @@ int main ()
         {
             cout <<"don't watch TV in the midnight again";
         }
-    //5th pathway (justice)
-        else if (cont == "joker" || cont == "ren amamaya")
+    //5th pathway (justice)آ
+        else if (cont == "joker" || cont == "ren amamya")
         {
             cout <<"dosen't hurt to take off that mask";
         }
